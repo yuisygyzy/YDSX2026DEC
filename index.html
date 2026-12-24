@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf5fb">
+  <meta name="description" content="炎冬岁叙 · FREETALK &amp; WALL ">
+  <title>炎冬岁叙 · FREETALK & REPO</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="page-background" aria-hidden="true"></div>
+  <div class="snowfall" id="snowfall" aria-hidden="true"></div>
+
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-snow" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.35">
+        <path d="M12 2v20M3.4 7l17.2 10M20.6 7 3.4 17"/>
+        <path d="m9.5 4.5 2.5 2 2.5-2M9.5 19.5l2.5-2 2.5 2M4.7 9.5l3.1.4M19.3 14.5l-3.1-.4M4.7 14.5l3.1-.4M19.3 9.5l-3.1.4"/>
+      </g>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M9 4h6l-1 5 3 3v2H7v-2l3-3z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path d="M12 14v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24">
+      <path d="M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19zM14.5 6l3.5 3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4.5 12.5 4.8 4.8L19.5 6.8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <path d="M7 10V8a5 5 0 0 1 10 0v2M5.5 10h13v10h-13z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner shell">
+      <a class="brand" href="#main" aria-label="炎冬岁叙，回到页面顶部">
+        <span class="brand__mark"><svg class="icon" aria-hidden="true"><use href="#i-snow"></use></svg></span>
+        <span class="brand__text">炎冬岁叙<small>FREETALK &amp; WALL</small></span>
+      </a>
+
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#freetalk"><span>01</span>FREETALK</a>
+        <a href="#wall"><span>02</span>REPO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="shell hero__inner">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__line"></span>REPO / WINTER ANTHOLOGY · 2026</p>
+          <h1 class="hero__title">炎冬<br>岁叙<span>。</span></h1>
+          <p class="hero__lede">❄️ ❄️ ❄️</p>
+          <p class="hero__desc">
+             
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#freetalk">
+              <span>FREETALK</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="button button--ghost" href="#wall">REPO</a>
+          </div>
+          <p class="hero__meta">FREETALK &amp; ANONYMOUS WALL</p>
+        </div>
+
+        <div class="hero__art" data-reveal>
+          <figure class="photo photo--back">
+            <span class="photo__tape" aria-hidden="true"></span>
+            <img src="img/IMG_4852.jpg" alt="雪夜里并肩的两人，冬日插画" width="1300" height="1300" decoding="async">
+            <figcaption>雪夜 · SNOW NIGHT</figcaption>
+          </figure>
+
+          <figure class="photo photo--front">
+            <span class="photo__tape" aria-hidden="true"></span>
+            <img src="img/IMG_4853.jpeg" alt="《炎冬岁叙》封面，雪夜车窗边并肩的两人" width="1075" height="1500" fetchpriority="high" decoding="async">
+            <figcaption>炎冬岁叙 · COVER</figcaption>
+          </figure>
+
+          <span class="hero__stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs>
+                <path id="hero-stamp-path" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"></path>
+              </defs>
+              <text><textPath href="#hero-stamp-path" startOffset="0">SNOW · WINTER · REPO · 2026 · </textPath></text>
+              <g class="hero__stamp-flake"><use href="#i-snow" x="46" y="46" width="28" height="28"></use></g>
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#freetalk" aria-label="向下浏览作者心语">
+        <span>SCROLL</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ===================== FREETALK ===================== -->
+    <section class="section freetalk" id="freetalk">
+      <div class="freetalk__glow" aria-hidden="true"></div>
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__title">
+            <p class="eyebrow"><span class="eyebrow__line"></span>WELCOME</p>
+            <h2>01 / FREETALK</h2>
+          </div>
+        </div>
+
+        <div class="talk-grid" id="talk-grid"></div>
+
+        <noscript>
+          <p class="noscript-note">作者心语需要启用 JavaScript 才能显示。</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ===================== WALL ===================== -->
+    <section class="section wall" id="wall">
+      <div class="wall__glow" aria-hidden="true"></div>
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__title">
+            <p class="eyebrow"><span class="eyebrow__line"></span>THANK YOU</p>
+            <h2>02 / MESSAGE WALL</h2>
+          </div>
+        </div>
+
+        <div class="board" data-reveal>
+          <div class="board__head">
+            <div class="board__title">
+              <span class="board__kicker">ANONYMOUS MESSAGE BOARD</span>
+              <h3>匿名留言墙<em>NO. 02</em></h3>
+            </div>
+            <div class="board__tools">
+              <span class="board__count"><strong id="wall-count">0</strong> 张便利贴</span>
+              <button class="wall-cta" id="wall-open" type="button">
+                <span class="wall-cta__icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></span>
+                <span>我也要留言</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="board__notes" id="wall-notes" aria-label="读者留言"></div>
+        </div>
+
+
+        <noscript>
+          <p class="wall__hint">留言墙需要启用 JavaScript 才能显示与发布留言。</p>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__inner">
+      <p class="footer__brand">炎冬岁叙<span>。</span></p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast__icon" id="toast-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+    <div class="toast__body">
+      <strong id="toast-title">REPO已上墙</strong>
+      <p id="toast-text">谢谢你留下的话。</p>
+    </div>
+    <button class="toast__close" id="toast-close" type="button" aria-label="关闭提示">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+  </div>
+
+  <dialog class="composer" id="composer" aria-labelledby="composer-title">
+    <div class="composer__panel">
+      <div class="composer__head">
+        <div>
+          <span class="composer__kicker">LEAVE A NOTE</span>
+          <h3 id="composer-title">贴一张REPO便利贴</h3>
+        </div>
+        <button class="composer__close" id="composer-close" type="button" aria-label="关闭留言框">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+
+      <form class="composer__form" id="composer-form" novalidate>
+        <label class="field" for="composer-text">
+          <span class="field__label">想写的话 <em>必填 · 最多 120 字</em></span>
+          <textarea id="composer-text" name="message" rows="4" maxlength="120" required placeholder="雪落下来的时候，我想起……"></textarea>
+          <span class="field__counter"><span id="composer-count">0</span> / 120</span>
+        </label>
+
+        <label class="field" for="composer-name">
+          <span class="field__label">署名 <em>选填 · 不填就是匿名</em></span>
+          <input id="composer-name" name="name" type="text" maxlength="16" autocomplete="nickname" placeholder="匿名的旅人">
+        </label>
+
+        <fieldset class="swatches">
+          <legend class="swatches__legend">便利贴颜色</legend>
+          <div class="swatches__row">
+            <label class="swatch">
+              <input type="radio" name="color" value="snow" checked>
+              <span class="swatch__paper swatch__paper--snow" aria-hidden="true"></span>
+              <span class="swatch__label">雪白</span>
+            </label>
+            <label class="swatch">
+              <input type="radio" name="color" value="ice">
+              <span class="swatch__paper swatch__paper--ice" aria-hidden="true"></span>
+              <span class="swatch__label">霜蓝</span>
+            </label>
+            <label class="swatch">
+              <input type="radio" name="color" value="sky">
+              <span class="swatch__paper swatch__paper--sky" aria-hidden="true"></span>
+              <span class="swatch__label">浅天蓝</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <p class="composer__status" id="composer-status" role="alert" hidden></p>
+
+        <div class="composer__actions">
+          <button class="button button--ghost" id="composer-cancel" type="button">再想想</button>
+          <button class="button button--primary" id="composer-submit" type="submit">
+            <span>贴到墙上</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
